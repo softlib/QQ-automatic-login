@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2019/11/19 16:00:35.000.353,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2019/11/20 11:56:21.000.284,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2019/12/27 08:40:34.000.174,=C:\Users\Administrator\Documents\RAD Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2019/12/27 09:28:27.000.430,C:\Users\Administrator\Documents\RAD Studio\Projects\Unit1.pas=D:\delphi_projects\QQ自动登录器\Unit1.pas</Transaction>
+    <Transaction>2019/12/27 09:28:27.000.430,C:\Users\Administrator\Documents\RAD Studio\Projects\Unit1.dfm=D:\delphi_projects\QQ自动登录器\Unit1.dfm</Transaction>
+    <Transaction>2019/12/27 09:28:41.000.341,C:\Users\Administrator\Documents\RAD Studio\Projects\Project1.dproj=D:\delphi_projects\QQ自动登录器\QQ自动登录器.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
